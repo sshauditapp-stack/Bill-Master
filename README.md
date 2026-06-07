@@ -144,7 +144,7 @@ Runs the full stack â€” PostgreSQL, PostgREST, and the React app behind Nginx â€
 
 ### Run
 ```bash
-docker compose up --build  || docker compose up -d
+docker compose up -d  || docker compose up --build
 ```
 
 The app will be available at `http://localhost:3000`
