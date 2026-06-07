@@ -1,4 +1,4 @@
-# Bill.v4 - Digital Billing System for Dress Shops
+# Bill-Master - Digital Billing System for Dress Shops
 
 [![Deployed on GitHub Pages](https://img.shields.io/badge/Deployed-GitHub%20Pages-blue)](https://sshauditapp-stack.github.io/Bill-Master/)
 [![React](https://img.shields.io/badge/React-18.2.0-61DAFB?logo=react)](https://reactjs.org/)
@@ -7,7 +7,7 @@
 
 ## 📖 Project Description
 
-Bill.v4 is a modern, full-featured digital billing web application specifically designed for dress shops and retail businesses. The application provides an intuitive interface for managing all aspects of retail operations including product inventory, customer management, invoice generation, sales tracking, and shop settings. Built with modern web technologies, it offers a seamless experience for streamlining retail business operations.
+Bill-Master is a modern, full-featured digital billing web application specifically designed for dress shops and retail businesses. The application provides an intuitive interface for managing all aspects of retail operations including product inventory, customer management, invoice generation, sales tracking, and shop settings. Built with modern web technologies, it offers a seamless experience for streamlining retail business operations.
 
 ### Key Highlights
 - **Modern UI/UX**: Clean, responsive interface built with React and TailwindCSS
@@ -60,7 +60,7 @@ Bill.v4 is a modern, full-featured digital billing web application specifically 
 ## 📁 File Structure
 
 ```
-bill.v4/
+Bill-Master/
 │
 ├── .github/
 │   └── workflows/          # GitHub Actions workflows for CI/CD
